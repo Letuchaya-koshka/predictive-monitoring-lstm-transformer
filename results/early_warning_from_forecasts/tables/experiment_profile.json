@@ -1,0 +1,53 @@
+{
+  "experiment": "Early warning derived from direct 60-second CPU forecasts",
+  "source_file": "data/processed/selected_machine.csv",
+  "machine_id": "m_694",
+  "rows_after_cleaning": 65024,
+  "time_step_seconds": 10.0,
+  "lookback_steps": 24,
+  "lookback_seconds": 240.0,
+  "forecast_horizon_steps": 6,
+  "forecast_horizon_seconds": 60.0,
+  "cpu_threshold_percent": 60.0,
+  "threshold_rule": "90th percentile of CPU values in chronological training period only",
+  "train_windows": 39772,
+  "validation_windows": 9110,
+  "test_windows": 8801,
+  "test_high_load_percent": 32.46222020224974,
+  "features": [
+    "cpu_util_percent",
+    "mem_util_percent",
+    "net_in",
+    "net_out",
+    "disk_io_percent"
+  ],
+  "neural_runs": 5,
+  "neural_seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "validation_best_losses": {
+    "LSTM_seed_42": 0.002941059498375075,
+    "LSTM_seed_43": 0.0034591119862549626,
+    "LSTM_seed_44": 0.0032318691697178614,
+    "LSTM_seed_45": 0.0033184273795793867,
+    "LSTM_seed_46": 0.0032255648353990787,
+    "Transformer_seed_42": 0.00282262770229459,
+    "Transformer_seed_43": 0.0028214006104260786,
+    "Transformer_seed_44": 0.0028853842999928426,
+    "Transformer_seed_45": 0.0027868260601988165,
+    "Transformer_seed_46": 0.0028116280009271577
+  },
+  "device": "CPU",
+  "notes": [
+    "Warning is derived from the forecasted CPU value, not from a separate classifier.",
+    "The threshold is the training-period 90th percentile and is specific to this machine/trace.",
+    "Validation and test periods are not used to calculate the CPU threshold.",
+    "The fixed warning lead is the forecast horizon; this experiment does not control the server.",
+    "The 5 neural runs are reported separately and summarized with mean and standard deviation."
+  ],
+  "elapsed_seconds": 2902.1116347312927
+}

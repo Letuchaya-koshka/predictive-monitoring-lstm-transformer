@@ -1,0 +1,10 @@
+{
+  "observed_intervals": 65023,
+  "intervals_of_10_seconds": 64739,
+  "intervals_longer_than_10_seconds": 284,
+  "expected_observations": 69120,
+  "actual_observations": 65024,
+  "missing_expected_observations": 4096,
+  "maximum_interval_seconds": 20150.0,
+  "intervals_not_multiple_of_10": 0
+}

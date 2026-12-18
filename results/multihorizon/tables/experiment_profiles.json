@@ -1,0 +1,80 @@
+[
+  {
+    "machine_id": "m_694",
+    "horizon_steps": 1,
+    "horizon_seconds": 10.0,
+    "lookback_steps": 24,
+    "lookback_seconds": 240.0,
+    "time_step_seconds": 10.0,
+    "train_windows": 40678,
+    "validation_windows": 9215,
+    "test_windows": 8936,
+    "features": [
+      "cpu_util_percent",
+      "mem_util_percent",
+      "net_in",
+      "net_out",
+      "disk_io_percent"
+    ],
+    "n_runs_per_neural_model": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  {
+    "machine_id": "m_694",
+    "horizon_steps": 6,
+    "horizon_seconds": 60.0,
+    "lookback_steps": 24,
+    "lookback_seconds": 240.0,
+    "time_step_seconds": 10.0,
+    "train_windows": 39772,
+    "validation_windows": 9110,
+    "test_windows": 8801,
+    "features": [
+      "cpu_util_percent",
+      "mem_util_percent",
+      "net_in",
+      "net_out",
+      "disk_io_percent"
+    ],
+    "n_runs_per_neural_model": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  },
+  {
+    "machine_id": "m_694",
+    "horizon_steps": 30,
+    "horizon_seconds": 300.0,
+    "lookback_steps": 24,
+    "lookback_seconds": 240.0,
+    "time_step_seconds": 10.0,
+    "train_windows": 35857,
+    "validation_windows": 8626,
+    "test_windows": 8241,
+    "features": [
+      "cpu_util_percent",
+      "mem_util_percent",
+      "net_in",
+      "net_out",
+      "disk_io_percent"
+    ],
+    "n_runs_per_neural_model": 5,
+    "seeds": [
+      42,
+      43,
+      44,
+      45,
+      46
+    ]
+  }
+]

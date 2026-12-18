@@ -1,0 +1,31 @@
+{
+  "input_file": "data/raw/machine_usage.csv",
+  "machine_id": "m_694",
+  "features": [
+    "cpu_util_percent",
+    "mem_util_percent",
+    "net_in",
+    "net_out",
+    "disk_io_percent"
+  ],
+  "lookback": 24,
+  "horizon": 1,
+  "train_ratio": 0.7,
+  "validation_ratio": 0.15,
+  "test_ratio": 0.15,
+  "n_runs": 5,
+  "epochs": 20,
+  "batch_size": 128,
+  "learning_rate": 0.001,
+  "hidden_size": 64,
+  "num_layers": 2,
+  "transformer_heads": 4,
+  "transformer_layers": 2,
+  "seed_base": 42,
+  "chunksize": 300000,
+  "horizons_steps": [
+    1,
+    6,
+    30
+  ]
+}

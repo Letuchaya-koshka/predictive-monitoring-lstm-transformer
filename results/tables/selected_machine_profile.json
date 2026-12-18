@@ -1,0 +1,49 @@
+{
+  "dataset": "Alibaba Cluster Trace v2018",
+  "machine_id": "m_694",
+  "valid_observations": 65024,
+  "timestamp_start_seconds": 0.0,
+  "timestamp_end_seconds": 691190.0,
+  "most_common_step_seconds": 10.0,
+  "regular_intervals_share": 0.9956323147194069,
+  "duplicate_timestamps_removed": 0,
+  "features": [
+    "cpu_util_percent",
+    "mem_util_percent",
+    "net_in",
+    "net_out",
+    "disk_io_percent"
+  ],
+  "feature_statistics": {
+    "cpu_util_percent": {
+      "mean": 46.07741756889764,
+      "std": 13.042974848566187,
+      "min": 14.0,
+      "max": 88.0
+    },
+    "mem_util_percent": {
+      "mean": 91.87646099901575,
+      "std": 3.2036098858107476,
+      "min": 78.0,
+      "max": 98.0
+    },
+    "net_in": {
+      "mean": 44.66243879183071,
+      "std": 3.973387228736853,
+      "min": 37.59,
+      "max": 51.48
+    },
+    "net_out": {
+      "mean": 38.444204601377955,
+      "std": 3.6068187547110706,
+      "min": 32.09,
+      "max": 44.76
+    },
+    "disk_io_percent": {
+      "mean": 8.735359251968504,
+      "std": 5.22223472955894,
+      "min": 1.0,
+      "max": 51.0
+    }
+  }
+}
